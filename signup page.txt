@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(to bottom, #1b0044, #3e1a73);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .signup-card {
+      background: #2c1a4e;
+      color: white;
+      padding: 40px 30px 60px;
+      border-radius: 15px;
+      width: 320px;
+      position: relative;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .signup-card h2 {
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    .input-box {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+      background-color: #eee;
+      color: #333;
+    }
+
+    .signup-btn {
+      background: linear-gradient(to right, #6c4ad4, #a167e7);
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-bottom: 50px;
+      transition: background 0.3s;
+    }
+
+    .signup-btn:hover {
+      background: linear-gradient(to right, #5c3ac2, #925be0);
+    }
+
+    .bottom-curve {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 60px;
+      background: white;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .bottom-curve a {
+      text-decoration: none;
+      color: #3d1973;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .bottom-curve a:hover {
+      color: #5c3ac2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="signup-card">
+    <h2>Sign up</h2>
+    <form onsubmit="handleSignUp(event)">
+      <div class="input-box">
+        <input type="text" placeholder="User name" required>
+      </div>
+      <div class="input-box">
+        <input type="email" placeholder="Email" required>
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Password" required>
+      </div>
+      <button type="submit" class="signup-btn">Sign up</button>
+    </form>
+
+    <div class="bottom-curve">
+      <a href="#">Login</a>
+    </div>
+  </div>
+
+  <script>
+    function handleSignUp(event) {
+      event.preventDefault();
+      alert("Sign up submitted! (This is just a mock form.)");
+    }
+  </script>
+
+</body>
+</html>
